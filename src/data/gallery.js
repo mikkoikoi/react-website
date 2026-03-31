@@ -1,0 +1,63 @@
+export const galleryData = {
+  sectionTitle: "Gallery",
+  sectionSubtitle: "Take a peek inside NAKAMA",
+  categories: ["All", "Ambiance", "Food", "Events"],
+  images: [
+    {
+      id: 1,
+      title: "Torii Gate Entrance",
+      category: "Ambiance",
+      placeholder: true,
+      description: "Our iconic entrance welcomes you",
+    },
+    {
+      id: 2,
+      title: "Signature Ramen",
+      category: "Food",
+      placeholder: true,
+      description: "Rich tonkotsu broth perfection",
+    },
+    {
+      id: 3,
+      title: "Manga Wall",
+      category: "Ambiance",
+      placeholder: true,
+      description: "A tribute to Japanese pop culture",
+    },
+    {
+      id: 4,
+      title: "Katsu Curry Rice",
+      category: "Food",
+      placeholder: true,
+      description: "Crispy, savory, delicious",
+    },
+    {
+      id: 5,
+      title: "Sakura Tree",
+      category: "Ambiance",
+      placeholder: true,
+      description: "Our centerpiece cherry blossom",
+    },
+    {
+      id: 6,
+      title: "Koi Pond Seating",
+      category: "Ambiance",
+      placeholder: true,
+      description: "Dine beside the tranquil waters",
+    },
+    {
+      id: 7,
+      title: "Cosplay Event",
+      category: "Events",
+      placeholder: true,
+      description: "Fun times with our community",
+    },
+    {
+      id: 8,
+      title: "Mango Pudding",
+      category: "Food",
+      placeholder: true,
+      description: "Sweet ending to your meal",
+    },
+  ],
+}
